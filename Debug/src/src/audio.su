@@ -1,0 +1,7 @@
+audio.c:162:6:AUDIO_ADC_Config	4	static
+audio.c:262:6:AUDIO_DAC_Config	4	static
+audio.c:354:6:AUDIO_Timer_Config	4	static
+audio.c:386:6:AUDIO_Main	8	static
+audio.c:475:6:AUDIO_PB_Callback	16	static
+audio.c:514:6:AUDIO_DMA2_Stream0_Callback	4	static
+audio.c:538:6:AUDIO_DMA1_Stream6_Callback	4	static
